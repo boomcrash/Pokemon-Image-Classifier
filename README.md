@@ -16,6 +16,12 @@ Clasificador de imágenes que distingue entre dos Pokémon (**Pikachu** y **Ratt
 
 ## Resultados
 
+![Imágenes nuevas clasificadas por el modelo](docs/predicciones.png)
+
+| Precisión | Pérdida |
+|---|---|
+| ![Precisión](docs/accuracy.png) | ![Pérdida](docs/loss.png) |
+
 Precisión de prueba de **90,9 %**. El conjunto de prueba tiene solo 11 imágenes, así que el resultado es ilustrativo y no concluyente.
 
 ## Siguientes mejoras
